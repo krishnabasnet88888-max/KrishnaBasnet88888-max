@@ -1,4 +1,8 @@
-## Hi there 👋
+## 👋 Hi, I'm Krishna Basnet
+
+💻 Developer at Coodeverse.com
+🚀 Web & Android Application Developer
+🎯 Currently searching for job opportunities
 
 <!--
 **krishnabasnet88888-max/KrishnaBasnet88888-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
